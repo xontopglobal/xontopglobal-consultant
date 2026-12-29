@@ -161,7 +161,7 @@ export const CREATIVE_PORTFOLIO = [
   { title: "Church & Event Flyers", category: "Event design", image: "https://images.unsplash.com/photo-1507692049790-de58290a4334?w=900&q=85", alt: "Church event and worship gathering", description: "Event posters, conference flyers and programme announcements." },
   { title: "Business Promotions", category: "Marketing design", image: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=900&q=85", alt: "Business team planning a marketing campaign", description: "Promotional graphics, product campaigns and sales creatives." },
   { title: "NGO Campaign Materials", category: "Nonprofit design", image: "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=900&q=85", alt: "Community education and outreach activity", description: "Fundraising campaigns, awareness posters and impact reports." },
-  { title: "Brand Identity", category: "Branding", image: "https://images.unsplash.com/photo-1634942536790-2532a9b7f8f4?w=900&q=85", alt: "Brand identity and stationery presentation", description: "Logo direction, brand colours, stationery and social templates." },
+  { title: "Brand Identity", category: "Branding", image: "https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=900&q=85", alt: "Brand identity and stationery presentation", description: "Logo direction, brand colours, stationery and social templates." },
   { title: "E-books & Publications", category: "Editorial design", image: "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=900&q=85", alt: "Books arranged for a publication project", description: "Digital guides, workbooks, brochures and company profiles." },
   { title: "Social Media Content", category: "Content design", image: "https://images.unsplash.com/photo-1611926653458-09294b3142bf?w=900&q=85", alt: "Social media content creation workspace", description: "Branded post sets, campaign calendars and platform graphics." },
 ];
@@ -244,7 +244,7 @@ export const SERVICE_IMAGES = {
     gallery: [
       "https://images.unsplash.com/photo-1578575437130-527eed3abbec?w=600&q=80",
       "https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?w=600&q=80",
-      "https://images.unsplash.com/photo-1588691866550-1aafa0e43f6e?w=600&q=80",
+      "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=600&q=80",
     ],
     alt: "Global sea-freight containers, warehouse logistics, and e-commerce product sourcing",
   },
