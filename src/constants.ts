@@ -8,6 +8,7 @@ export const WHATSAPP_TEXT =
 
 export const NAV_LINKS = [
   { label: "Services", href: "#services" },
+  { label: "Pricing", href: "#packages" },
   { label: "Creative Portfolio", href: "#creative-portfolio" },
   { label: "Travel Desk", href: "#travel-booking" },
   { label: "Importation Academy", href: "#import" },
@@ -261,7 +262,6 @@ export const SERVICE_IMAGES = {
     gallery: [
       "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=600&q=80",
       "https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=600&q=80",
-      "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&q=80",
     ],
     alt: "Executive boardroom strategy session, masterclass keynote speaker",
   },
