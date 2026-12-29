@@ -3,6 +3,7 @@ import { Toaster } from "sonner";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import ServicesBento from "./components/ServicesBento";
+import ServicePackages from "./components/ServicePackages";
 import TravelBookingHub from "./components/TravelBookingHub";
 import HomepagePromotions from "./components/HomepagePromotions";
 import ConsultationAndContact from "./components/ConsultationAndContact";
@@ -27,6 +28,7 @@ export default function App() {
         <Hero />
         <HomepagePromotions />
         <ServicesBento />
+        <ServicePackages />
         <TravelBookingHub />
       </main>
 
