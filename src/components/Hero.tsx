@@ -162,9 +162,6 @@ export default function Hero() {
               <span className="inline-flex items-center gap-2 rounded-full bg-cyan-500/10 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-cyan-600 dark:text-cyan-300">
                 <Compass size={13} weight="fill" /> Instant Quote Guide
               </span>
-              <span className="text-[11px] font-medium text-slate-400 dark:text-slate-500">
-                Typical investment
-              </span>
             </div>
 
             <AnimatedQuote key={q.label} quote={q} />
