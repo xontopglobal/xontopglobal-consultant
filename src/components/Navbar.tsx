@@ -1,19 +1,18 @@
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import {
-      GithubLogo,
-      List,
-      Sparkle,
-      WhatsappLogo,
+  GithubLogo,
+  List,
+  Sparkle,
+  WhatsappLogo,
   X,
 } from "@phosphor-icons/react";
 import {
-    BRAND_NAME,
-    NAV_LINKS,
-    WHATSAPP_LINK,
-    WHATSAPP_TEXT,
-  } from "../constants";
-
+  BRAND_NAME,
+  NAV_LINKS,
+  WHATSAPP_LINK,
+  WHATSAPP_TEXT,
+} from "../constants";
 
 interface NavbarProps {
   onConsult: () => void;
@@ -22,66 +21,57 @@ interface NavbarProps {
 
 export default function Navbar({ onConsult, onDeployGuide }: NavbarProps) {
   const [open, setOpen] = useState(false);
-
   const close = () => setOpen(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-200/70 bg-white/85 backdrop-blur-xl dark:border-white/10 dark:bg-[#0A192F]/85">
-      <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <a href="#top" className="flex items-center gap-2.5">
-          <span className="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-emerald-500 to-cyan-600 text-white shadow-lg shadow-emerald-500/25">
-            <Sparkle size={20} weight="fill" />
+    <header className="sticky top-0 z-50 border-b-2 border-[#F2C14E]/70 bg-white/95 shadow-[0_5px_24px_rgba(83,13,39,0.08)] backdrop-blur-xl dark:border-[#F2C14E]/30 dark:bg-[#160A10]/95">
+      <nav className="mx-auto flex min-h-[76px] max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:min-h-[88px] lg:px-8">
+        <a href="#top" aria-label={BRAND_NAME} className="group flex min-w-0 items-center gap-2.5 sm:gap-3.5">
+          <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-[#B20D3A] via-[#8F1236] to-[#5C102A] text-[#FFE08A] shadow-lg shadow-[#8F1236]/25 ring-2 ring-[#F2C14E]/70 transition-transform group-hover:scale-105 sm:h-14 sm:w-14">
+            <Sparkle size={27} weight="fill" />
           </span>
-          <span className="text-lg font-extrabold tracking-tight text-slate-900 dark:text-white">
-            Xonto
-            <span className="bg-gradient-to-r from-emerald-500 to-cyan-500 bg-clip-text text-transparent">
-              global
+          <span className="min-w-0 leading-none">
+            <span className="block whitespace-nowrap text-[clamp(1.08rem,4.4vw,1.8rem)] font-black tracking-[-0.055em] text-[#68142F]">
+              Xonto<span className="text-[#D99A13]">pglobal</span>
             </span>
-            <span className="ml-1.5 text-xs font-bold text-slate-400 dark:text-slate-500">
+            <span className="mt-1.5 inline-flex items-center rounded-md bg-[#68142F] px-2 py-1 text-[9px] font-extrabold uppercase tracking-[0.22em] text-[#FFE08A] shadow-sm sm:text-[10px]">
               Consultant
             </span>
           </span>
         </a>
 
-        <div className="hidden items-center gap-7 lg:flex">
+        <div className="hidden items-center gap-6 xl:flex">
           {NAV_LINKS.map((l) => (
             <a
               key={l.href}
               href={l.href}
-              className="text-sm font-medium text-slate-600 transition hover:text-emerald-600 dark:text-slate-300 dark:hover:text-emerald-400"
+              className="text-sm font-bold text-slate-700 transition hover:text-[#A20F3B] dark:text-slate-200 dark:hover:text-[#F2C14E]"
             >
               {l.label}
             </a>
           ))}
         </div>
 
-        <div className="hidden items-center gap-3 lg:flex">
-          <a
-    
-            className="grid h-10 w-10 place-items-center rounded-full border border-slate-200 text-slate-600 transition hover:border-emerald-500 hover:text-emerald-600 dark:border-white/15 dark:text-slate-300 dark:hover:border-emerald-400 dark:hover:text-emerald-400"
-            aria-label="Call Xontopglobal Consultant"
-          >
-            
-          </a>
+        <div className="hidden items-center gap-2.5 xl:flex">
           <a
             href={`${WHATSAPP_LINK}?text=${encodeURIComponent(WHATSAPP_TEXT)}`}
             target="_blank"
             rel="noreferrer"
-            className="flex items-center gap-2 rounded-full bg-emerald-600 px-4 py-2.5 text-sm font-semibold text-white shadow-lg shadow-emerald-600/25 transition hover:bg-emerald-500"
+            className="flex items-center gap-2 rounded-full bg-gradient-to-r from-[#8F1236] to-[#B20D3A] px-4 py-2.5 text-sm font-extrabold text-white shadow-lg shadow-[#8F1236]/20 transition hover:-translate-y-0.5 hover:brightness-110"
           >
             <WhatsappLogo size={18} weight="fill" />
             WhatsApp
           </a>
           <button
             onClick={onDeployGuide}
-            className="flex items-center gap-2 rounded-full border border-slate-200 px-3 py-2.5 text-sm font-medium text-slate-600 transition hover:border-emerald-500 hover:text-emerald-600 dark:border-white/15 dark:text-slate-300 dark:hover:border-emerald-400 dark:hover:text-emerald-400"
+            className="flex items-center gap-2 rounded-full border-2 border-[#E7C45B] px-3 py-2 text-sm font-bold text-[#741630] transition hover:bg-[#FFF5D6] dark:text-[#FFE08A]"
           >
-            <GithubLogo size={18} weight="bold" />
+            <GithubLogo size={17} weight="bold" />
             Connect GitHub
           </button>
           <button
             onClick={onConsult}
-            className="rounded-full bg-slate-900 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-slate-700 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200"
+            className="rounded-full bg-[#F2C14E] px-4 py-2.5 text-sm font-extrabold text-[#4F1025] shadow-md transition hover:-translate-y-0.5 hover:bg-[#FFD66B]"
           >
             Free Consultation
           </button>
@@ -89,10 +79,11 @@ export default function Navbar({ onConsult, onDeployGuide }: NavbarProps) {
 
         <button
           onClick={() => setOpen(!open)}
-          className="grid h-10 w-10 place-items-center rounded-lg border border-slate-200 text-slate-700 lg:hidden dark:border-white/15 dark:text-slate-200"
-          aria-label="Toggle menu"
+          className="grid h-11 w-11 shrink-0 place-items-center rounded-xl border-2 border-[#E5B93F] bg-gradient-to-br from-[#8F1236] to-[#5C102A] text-[#FFE08A] shadow-md shadow-[#8F1236]/20 transition hover:scale-[1.03] lg:hidden"
+          aria-label={open ? "Close menu" : "Open menu"}
+          aria-expanded={open}
         >
-          {open ? <X size={20} weight="bold" /> : <List size={20} weight="bold" />}
+          {open ? <X size={23} weight="bold" /> : <List size={25} weight="bold" />}
         </button>
       </nav>
 
@@ -103,7 +94,7 @@ export default function Navbar({ onConsult, onDeployGuide }: NavbarProps) {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.25, ease: "easeInOut" }}
-            className="overflow-hidden border-t border-slate-200 bg-white lg:hidden dark:border-white/10 dark:bg-[#0A192F]"
+            className="overflow-hidden border-t border-[#E7C45B]/60 bg-white lg:hidden dark:bg-[#1A0B12]"
           >
             <div className="space-y-1 px-4 py-4">
               {NAV_LINKS.map((l) => (
@@ -111,37 +102,31 @@ export default function Navbar({ onConsult, onDeployGuide }: NavbarProps) {
                   key={l.href}
                   href={l.href}
                   onClick={close}
-                  className="block rounded-lg px-3 py-2.5 text-sm font-medium text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-white/10"
+                  className="block rounded-xl px-3 py-3 text-sm font-bold text-[#68142F] transition hover:bg-[#FFF3D0] dark:text-white dark:hover:bg-white/10"
                 >
                   {l.label}
                 </a>
               ))}
-              <div className="flex gap-3 pt-3">
+              <div className="grid grid-cols-1 gap-2 pt-3 sm:grid-cols-3">
                 <a
                   href={`${WHATSAPP_LINK}?text=${encodeURIComponent(WHATSAPP_TEXT)}`}
                   target="_blank"
                   rel="noreferrer"
-                  className="flex flex-1 items-center justify-center gap-2 rounded-full bg-emerald-600 px-4 py-3 text-sm font-semibold text-white"
+                  className="flex items-center justify-center gap-2 rounded-full bg-[#8F1236] px-4 py-3 text-sm font-extrabold text-white"
                 >
                   <WhatsappLogo size={18} weight="fill" /> WhatsApp
                 </a>
                 <button
-                  onClick={() => {
-                    onConsult();
-                    close();
-                  }}
-                  className="flex-1 rounded-full bg-slate-900 px-4 py-3 text-sm font-semibold text-white dark:bg-white dark:text-slate-900"
+                  onClick={() => { onConsult(); close(); }}
+                  className="rounded-full bg-[#F2C14E] px-4 py-3 text-sm font-extrabold text-[#4F1025]"
                 >
                   Free Consultation
                 </button>
                 <button
-                  onClick={() => {
-                    onDeployGuide();
-                    close();
-                  }}
-                  className="flex-1 rounded-full border border-slate-200 px-4 py-3 text-sm font-semibold text-slate-700 transition hover:border-emerald-500 hover:text-emerald-600 dark:border-white/15 dark:text-slate-200 dark:hover:border-emerald-400 dark:hover:text-emerald-400"
+                  onClick={() => { onDeployGuide(); close(); }}
+                  className="flex items-center justify-center gap-2 rounded-full border-2 border-[#E7C45B] px-4 py-3 text-sm font-bold text-[#741630] dark:text-[#FFE08A]"
                 >
-                  Connect GitHub
+                  <GithubLogo size={17} weight="bold" /> Connect GitHub
                 </button>
               </div>
             </div>
