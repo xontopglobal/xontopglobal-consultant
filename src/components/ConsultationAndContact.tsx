@@ -20,12 +20,7 @@ import {
 } from "../constants";
 import { toast } from "sonner";
 
-const ROADMAP = [
-  { step: "1", title: "Choose your package", text: "Business Name, LLC, or Incorporated Trustees — we help you pick." },
-  { step: "2", title: "Send your documents", text: "Valid ID, passport photo, and proposed name(s) or trustees' details." },
-  { step: "3", title: "We file & follow up", text: "We handle CAC filing, TIN, SCUML, and status tracking for you." },
-  { step: "4", title: "Receive your certificates", text: "Digital certificates delivered fast, with printed copies available." },
-];
+
 
 export default function ConsultationAndContact() {
   const [form, setForm] = useState({
@@ -305,39 +300,6 @@ ${form.message || "I'd like a consultation."}`
           </div>
         </div>
 
-        {/* CAC roadmap */}
-        <div id="cac-flow" className="mt-20">
-          <div className="max-w-2xl">
-            <span className="text-xs font-bold uppercase tracking-[0.2em] text-indigo-600 dark:text-indigo-400">
-              CAC Step-by-Step
-            </span>
-            <h3 className="mt-3 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl dark:text-white">
-              From documents to certificates in 4 steps
-            </h3>
-          </div>
-          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {ROADMAP.map((r, i) => (
-              <motion.div
-                key={r.step}
-                initial={{ opacity: 0, y: 16 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-60px" }}
-                transition={{ duration: 0.4, delay: i * 0.08, ease: "easeOut" }}
-                className="relative rounded-2xl border border-slate-200 bg-white p-6 dark:border-white/10 dark:bg-white/5"
-              >
-                <span className="grid h-10 w-10 place-items-center rounded-xl bg-indigo-600 text-lg font-extrabold text-white shadow-lg shadow-indigo-600/25">
-                  {r.step}
-                </span>
-                <p className="mt-4 text-sm font-extrabold text-slate-900 dark:text-white">
-                  {r.title}
-                </p>
-                <p className="mt-1.5 text-xs leading-relaxed text-slate-500 dark:text-slate-400">
-                  {r.text}
-                </p>
-              </motion.div>
-            ))}
-          </div>
-        </div>
       </div>
       </section>
 
@@ -428,7 +390,6 @@ function Footer() {
             <ul className="mt-4 space-y-2.5">
               {[
                 { label: "Free Consultation", href: "#contact" },
-                { label: "CAC Roadmap", href: "#cac-flow" },
                 { label: "Importation Academy", href: "#import" },
                 { label: "Travel Desk", href: "#travel" },
                 { label: "XonBot AI", href: "#top" },
