@@ -8,6 +8,7 @@ export const WHATSAPP_TEXT =
 
 export const NAV_LINKS = [
   { label: "Services", href: "#services" },
+  { label: "Pricing", href: "#packages" },
   { label: "Creative Portfolio", href: "#creative-portfolio" },
   { label: "Travel Desk", href: "#travel-booking" },
   { label: "Importation Academy", href: "#import" },
