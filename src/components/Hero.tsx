@@ -54,7 +54,7 @@ export default function Hero() {
             className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-4 py-1.5 text-xs font-semibold text-emerald-700 dark:border-emerald-400/30 dark:bg-emerald-400/10 dark:text-emerald-300"
           >
             <ShieldCheck size={15} weight="fill" />
-            CAC Accredited &amp; Certified Digital Partners
+            Your Partner in Business &amp; Digital Growth
           </motion.div>
 
           <motion.h1
