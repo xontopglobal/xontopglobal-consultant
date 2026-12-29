@@ -1,6 +1,17 @@
-import { ArrowUpRight, ShoppingBag, CarFront } from "lucide-react";
+import { ArrowUpRight, ShoppingBag, CarFront, Plane } from "lucide-react";
 
 const promotions = [
+  {
+    name: "Trip.com Travel",
+    eyebrow: "TRAVEL BOOKING",
+    title: "Book flights, hotels and cars",
+    description: "Compare travel options and arrange flights, hotel stays and car rentals with Trip.com.",
+    image: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1200&q=85",
+    href: "https://Trip.com?Allianceid=3327965&SID=15620224&trip_sub1=&trip_sub3=D22858194",
+    action: "Explore Trip.com",
+    icon: Plane,
+    tone: "from-sky-500 to-blue-600",
+  },
   {
     name: "Jumia Shopping",
     eyebrow: "SHOPPING PARTNER",
@@ -33,11 +44,11 @@ export default function HomepagePromotions() {
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-emerald-600 dark:text-emerald-400">Partner offers</p>
             <h2 id="homepage-promotions-title" className="mt-2 text-2xl font-extrabold text-slate-900 sm:text-3xl dark:text-white">Explore our featured promotions</h2>
-            <p className="mt-2 max-w-2xl text-sm text-slate-600 dark:text-slate-300">Discover shopping and vehicle offers from our featured partners.</p>
+            <p className="mt-2 max-w-2xl text-sm text-slate-600 dark:text-slate-300">Discover travel, shopping and vehicle offers from our featured partners.</p>
           </div>
           <span className="rounded-full border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-500 dark:border-white/10 dark:bg-white/5 dark:text-slate-400">Partner links</span>
         </div>
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-2">
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {promotions.map((item) => {
             const Icon = item.icon;
             const external = item.href.startsWith("http");
