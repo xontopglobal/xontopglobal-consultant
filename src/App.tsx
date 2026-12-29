@@ -1,4 +1,5 @@
-import { useCallback, useState } from "react";
+import { useEffect, useState } from "react";
+import { BrowserRouter, Route, Routes, useLocation, useNavigate } from "react-router-dom";
 import { Toaster } from "sonner";
 import { MapPin, Truck, Plane } from "lucide-react";
 import Navbar from "./components/Navbar";
@@ -10,19 +11,33 @@ import HomepagePromotions from "./components/HomepagePromotions";
 import ConsultationAndContact from "./components/ConsultationAndContact";
 import AIChatBot from "./components/AIChatBot";
 
-export default function App() {
-  const [chatOpen, setChatOpen] = useState(false);
+function ScrollManager() {
+  const { pathname, hash } = useLocation();
 
-  const scrollTo = useCallback((id: string) => {
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
-  }, []);
+  useEffect(() => {
+    if (hash) {
+      const timer = window.setTimeout(() => {
+        document.querySelector(hash)?.scrollIntoView({ behavior: "smooth", block: "start" });
+      }, 120);
+      return () => window.clearTimeout(timer);
+    }
+    window.scrollTo({ top: 0, behavior: "auto" });
+  }, [pathname, hash]);
+
+  return null;
+}
+
+function SiteLayout() {
+  const [chatOpen, setChatOpen] = useState(false);
+  const navigate = useNavigate();
 
   return (
     <div className="min-h-screen bg-[#F4F7FB] text-slate-900 antialiased dark:bg-[#0A192F] dark:text-white">
       <Toaster position="top-right" richColors />
+      <ScrollManager />
       <Navbar
-        onConsult={() => scrollTo("contact")}
-        onDeployGuide={() => scrollTo("services")}
+        onConsult={() => navigate("/#contact")}
+        onDeployGuide={() => navigate("/services")}
       />
 
       <div className="border-b border-emerald-200/70 bg-gradient-to-r from-slate-950 via-[#123B55] to-emerald-800 px-4 py-3 text-white">
@@ -44,15 +59,25 @@ export default function App() {
       </div>
 
       <main>
-        <Hero />
-        <HomepagePromotions />
-        <ServicesBento />
-        <ServicePackages />
-        <TravelBookingHub />
+        <Routes>
+          <Route path="/" element={<><Hero /><HomepagePromotions /></>} />
+          <Route path="/services" element={<ServicesBento />} />
+          <Route path="/pricing" element={<ServicePackages />} />
+          <Route path="/travel" element={<TravelBookingHub />} />
+          <Route path="*" element={<><Hero /><HomepagePromotions /></>} />
+        </Routes>
       </main>
 
       <ConsultationAndContact />
       <AIChatBot open={chatOpen} onOpen={() => setChatOpen(true)} onClose={() => setChatOpen(false)} />
     </div>
+  );
+}
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <SiteLayout />
+    </BrowserRouter>
   );
 }
