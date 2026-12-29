@@ -13,17 +13,6 @@ const promotions = [
     tone: "from-orange-500 to-amber-500",
   },
   {
-    name: "Trip.com",
-    eyebrow: "TRAVEL PARTNER",
-    title: "Book hotels and flights with Trip.com",
-    description: "Explore flights, hotels and travel options for your next trip.",
-    image: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1200&q=85",
-    href: "https://www.trip.com/",
-    action: "Visit Trip.com",
-    icon: Plane,
-    tone: "from-blue-600 to-indigo-600",
-  },
-  {
     name: "Airalo",
     eyebrow: "TRAVEL CONNECTIVITY",
     title: "Stay connected with an Airalo eSIM",
