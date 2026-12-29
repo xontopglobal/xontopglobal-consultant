@@ -55,7 +55,7 @@ export const SERVICES: Service[] = [
     title: "Google Business Profile",
     tagline: "Get found on Google Maps",
     description:
-      "We register, verify, and optimize your business on Google Maps and Search so local customers find you first with a 5-star reputation setup.",
+      "We help set up and optimize your Google Business Profile so local customers can find accurate information about your business on Google Search and Maps.",
     icon: "pin",
     accent: "from-emerald-500 to-teal-600",
     features: [
@@ -71,7 +71,7 @@ export const SERVICES: Service[] = [
     title: "SEO & Organic Growth",
     tagline: "Dominate search rankings",
     description:
-      "Technical SEO, keyword dominance, and content strategy that scale your organic traffic and put your brand on page one.",
+      "Technical SEO, keyword research, and content improvements designed to strengthen your website’s search visibility over time.",
     icon: "chart",
     accent: "from-amber-500 to-orange-600",
     features: [
@@ -103,7 +103,7 @@ export const SERVICES: Service[] = [
     title: "Flight Tickets & Travel Desk",
     tagline: "Fly domestic & international",
     description:
-      "Domestic and international flight booking as a licensed travel agent with competitive fares, itinerary planning, and visa consultation support.",
+      "Assistance with domestic and international flight enquiries, itinerary planning, and general visa application guidance. Flight availability and fares are confirmed at the time of enquiry.",
     icon: "flight",
     accent: "from-cyan-500 to-sky-600",
     features: [
@@ -111,7 +111,7 @@ export const SERVICES: Service[] = [
       "Visa consultation & guidance",
       "Itinerary & route planning",
       "Group & corporate bookings",
-      "24/7 travel support",
+      "Travel enquiry and booking assistance",
     ],
   },
   {
