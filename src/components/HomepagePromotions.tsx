@@ -2,6 +2,17 @@ import { ArrowUpRight, Plane, ShoppingBag, Smartphone, CarFront } from "lucide-r
 
 const promotions = [
   {
+    name: "Trip.com Airport Transfers",
+    eyebrow: "AIRPORT TRANSFERS",
+    title: "Arrange a smooth airport pickup",
+    description: "Explore convenient airport transfer options for your arrival and family travel.",
+    image: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1200&q=85",
+    href: "https://Trip.com?Allianceid=3327965&SID=15620224&trip_sub1=&trip_sub3=D22858194",
+    action: "Book airport transfer",
+    icon: Plane,
+    tone: "from-blue-600 to-indigo-600",
+  },
+  {
     name: "Jumia Shopping",
     eyebrow: "SHOPPING PARTNER",
     title: "Shop online and discover great deals",
@@ -44,7 +55,7 @@ export default function HomepagePromotions() {
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-emerald-600 dark:text-emerald-400">Partner offers</p>
             <h2 id="homepage-promotions-title" className="mt-2 text-2xl font-extrabold text-slate-900 sm:text-3xl dark:text-white">Explore our featured promotions</h2>
-            <p className="mt-2 max-w-2xl text-sm text-slate-600 dark:text-slate-300">Useful shopping, travel, connectivity and vehicle destinations in one place.</p>
+            <p className="mt-2 max-w-2xl text-sm text-slate-600 dark:text-slate-300">Discover shopping, airport transfers, travel connectivity and vehicle offers in one place.</p>
           </div>
           <span className="rounded-full border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-500 dark:border-white/10 dark:bg-white/5 dark:text-slate-400">Partner links</span>
         </div>
@@ -70,7 +81,7 @@ export default function HomepagePromotions() {
             );
           })}
         </div>
-        <p className="mt-4 text-xs text-slate-400 dark:text-slate-500">Jumia and BE FORWARD links are affiliate/referral destinations. Other partner cards will be connected when their affiliate URLs are supplied.</p>
+        <p className="mt-4 text-xs text-slate-400 dark:text-slate-500">Jumia, Trip.com and BE FORWARD cards use the affiliate/referral links supplied. Airalo will be connected when its affiliate URL is available.</p>
       </div>
     </section>
   );
