@@ -230,8 +230,6 @@ export default function ServicesBento() {
         <CACPackages />
         {/* Digital Importation Academy */}
         <ImportAcademy />
-        {/* Flight inquiry */}
-        <FlightDesk />
         {/* Conference & Executive Consulting */}
         <ConferenceConsulting />
       </div>
