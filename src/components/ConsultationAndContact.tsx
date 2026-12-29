@@ -412,20 +412,30 @@ function Footer() {
               Contact
             </p>
             <ul className="mt-4 space-y-3 text-sm text-slate-500 dark:text-slate-400">
-              <li className="flex items-center gap-2.5">
-              
-              </li>
-              <li className="flex items-center gap-2.5">
-                <Envelope size={15} weight="fill" className="shrink-0 text-cyan-600 dark:text-cyan-400" />
-                <a href={`mailto:${EMAIL}`} className="break-all transition hover:text-cyan-600 dark:hover:text-cyan-400">
+              <li>
+                <a href={`mailto:${EMAIL}`} className="flex items-center gap-2.5 break-all transition hover:text-cyan-600 dark:hover:text-cyan-400">
+                  <Envelope size={15} weight="fill" className="shrink-0 text-cyan-600 dark:text-cyan-400" />
                   {EMAIL}
                 </a>
               </li>
-              <li className="flex items-center gap-2.5">
-                <MapPin size={15} weight="fill" className="shrink-0 text-slate-400" />
-                Nigeria · Serving clients worldwide
-              </li>
             </ul>
+            <div className="mt-5 rounded-2xl bg-gradient-to-br from-slate-900 via-[#123B55] to-emerald-700 p-4 text-white shadow-lg shadow-slate-900/15">
+              <div className="flex items-start gap-3">
+                <span className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-white/15 text-emerald-200">
+                  <MapPin size={18} weight="fill" />
+                </span>
+                <div>
+                  <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-emerald-200">
+                    Our Office
+                  </p>
+                  <address className="mt-2 not-italic text-sm font-semibold leading-relaxed text-white">
+                    200C Ab-OW,<br />
+                    Aba, 450272,<br />
+                    Abia State, Nigeria
+                  </address>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
 
