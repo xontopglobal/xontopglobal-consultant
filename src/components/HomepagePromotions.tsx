@@ -1,14 +1,14 @@
-import { ArrowUpRight, Plane, ShoppingBag, Smartphone, CarFront } from "lucide-react";
+import { ArrowUpRight, Plane, ShoppingBag, CarFront } from "lucide-react";
 
 const promotions = [
   {
-    name: "Trip.com Airport Transfers",
-    eyebrow: "AIRPORT TRANSFERS",
-    title: "Arrange a smooth airport pickup",
-    description: "Explore convenient airport transfer options for your arrival and family travel.",
+    name: "Trip.com Travel Booking",
+    eyebrow: "FLIGHTS • HOTELS • CAR RENTAL",
+    title: "Book flights, hotels and cars",
+    description: "Compare travel options and arrange flights, hotel stays and car rentals with Trip.com.",
     image: "/images/trip-airport-transfer.webp",
     href: "https://Trip.com?Allianceid=3327965&SID=15620224&trip_sub1=&trip_sub3=D22858194",
-    action: "Book airport transfer",
+    action: "Book flights, hotels & cars",
     icon: Plane,
     tone: "from-blue-600 to-indigo-600",
   },
@@ -22,17 +22,6 @@ const promotions = [
     action: "Shop Jumia",
     icon: ShoppingBag,
     tone: "from-orange-500 to-amber-500",
-  },
-  {
-    name: "Airalo",
-    eyebrow: "TRAVEL CONNECTIVITY",
-    title: "Stay connected with an Airalo eSIM",
-    description: "Explore digital SIM options for international travel.",
-    image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200&q=85",
-    href: "https://www.airalo.com/",
-    action: "Explore eSIMs",
-    icon: Smartphone,
-    tone: "from-orange-500 to-red-500",
   },
   {
     name: "BE FORWARD",
@@ -55,11 +44,11 @@ export default function HomepagePromotions() {
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-emerald-600 dark:text-emerald-400">Partner offers</p>
             <h2 id="homepage-promotions-title" className="mt-2 text-2xl font-extrabold text-slate-900 sm:text-3xl dark:text-white">Explore our featured promotions</h2>
-            <p className="mt-2 max-w-2xl text-sm text-slate-600 dark:text-slate-300">Discover shopping, airport transfers, travel connectivity and vehicle offers in one place.</p>
+            <p className="mt-2 max-w-2xl text-sm text-slate-600 dark:text-slate-300">Discover travel bookings, shopping and vehicle offers in one place.</p>
           </div>
           <span className="rounded-full border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-500 dark:border-white/10 dark:bg-white/5 dark:text-slate-400">Partner links</span>
         </div>
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {promotions.map((item) => {
             const Icon = item.icon;
             const external = item.href.startsWith("http");
@@ -81,7 +70,7 @@ export default function HomepagePromotions() {
             );
           })}
         </div>
-        <p className="mt-4 text-xs text-slate-400 dark:text-slate-500">Jumia, Trip.com and BE FORWARD cards use the affiliate/referral links supplied. Airalo will be connected when its affiliate URL is available.</p>
+        <p className="mt-4 text-xs text-slate-400 dark:text-slate-500">Trip.com, Jumia and BE FORWARD links use the affiliate/referral URLs supplied.</p>
       </div>
     </section>
   );
