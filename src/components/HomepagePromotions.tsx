@@ -7,7 +7,7 @@ const promotions = [
     title: "Shop online and discover great deals",
     description: "Browse products across fashion, electronics, home and more.",
     image: "https://images.unsplash.com/photo-1607082349566-187342175e2f?w=1200&q=85",
-    href: "https://www.jumia.com.ng/",
+    href: "https://jforce.jumia.com.ng/s/gHkbkeJ",
     action: "Shop Jumia",
     icon: ShoppingBag,
     tone: "from-orange-500 to-amber-500",
@@ -35,13 +35,13 @@ const promotions = [
     tone: "from-orange-500 to-red-500",
   },
   {
-    name: "Vehicle Deals",
-    eyebrow: "AUTO PROMOTIONS",
-    title: "Explore featured vehicle offers",
-    description: "View vehicle promotions and contact our team for assistance.",
+    name: "BE FORWARD",
+    eyebrow: "VEHICLE DEALS",
+    title: "Find your next vehicle with BE FORWARD",
+    description: "Browse vehicles and explore available stock from BE FORWARD.",
     image: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1200&q=85",
-    href: "#contact",
-    action: "Enquire now",
+    href: "https://www.beforward.jp/stocklist?refer_bfs=556807&utm_source=sns&utm_medium=social&utm_term=BFS_Share&utm_content=sharelink&utm_campaign=supporters_profilepage",
+    action: "View vehicle stock",
     icon: CarFront,
     tone: "from-slate-700 to-slate-900",
   },
@@ -81,7 +81,7 @@ export default function HomepagePromotions() {
             );
           })}
         </div>
-        <p className="mt-4 text-xs text-slate-400 dark:text-slate-500">Promotional previews and destination links are temporary placeholders. Replace them with approved creative assets and tracked affiliate URLs when available.</p>
+        <p className="mt-4 text-xs text-slate-400 dark:text-slate-500">Jumia and BE FORWARD links are affiliate/referral destinations. Other partner cards will be connected when their affiliate URLs are supplied.</p>
       </div>
     </section>
   );
