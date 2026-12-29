@@ -64,6 +64,12 @@ const KB: KBEntry[] = [
     actions: ["Social media plan", "Run ads"],
   },
   {
+    match: ["creative", "flyer", "poster", "graphic design", "branding", "logo", "ebook", "e-book", "brochure", "presentation", "canva", "ai content"],
+    text: "Our Creative & AI Solutions cover professional flyers, posters, business branding, social media graphics, e-books, brochures, presentations, and AI-assisted content. Share the type of design you need, your deadline, and any reference images, and we'll prepare a quote.",
+    card: "quote",
+    actions: ["Request a flyer", "Business branding", "Social media designs", "E-book design"],
+  },
+  {
     match: ["import", "1688", "taobao", "alibaba", "china", "shipping", "clearing", "rmb", "digital import"],
     text: "Our Digital Importation Academy teaches 1688, Taobao, and Alibaba sourcing, RMB payment rails, and China→Nigeria shipping & clearing — no middlemen. Masterclass: ₦150,000–₦400,000 (2–6 weeks). Ready to start sourcing?",
     card: "quote",
@@ -104,7 +110,7 @@ function findReply(input: string): KBEntry {
   }
   return best ?? {
     match: [],
-    text: "Great question! I can help with CAC registration, websites & apps, social media marketing, Google Business setup, SEO, importation coaching, and flight bookings. Could you share a bit more detail so I can point you to the right expert?",
+    text: "Great question! I can help with CAC registration, websites & apps, social media marketing, creative design, Google Business setup, SEO, importation coaching, and flight bookings. Could you share a bit more detail so I can point you to the right expert?",
     actions: ["How much is CAC?", "Book a flight", "Build a website", "Talk to human"],
   };
 }
@@ -114,13 +120,14 @@ const QUICK_PROMPTS = [
   "Book a flight to London",
   "I want to learn 1688 importation",
   "Build an e-commerce website",
+  "I need a professional flyer or branding",
   "Register my business on Google Map",
 ];
 
 const WELCOME: ChatMessage = {
   id: "welcome",
   role: "bot",
-  text: `Hi, I'm XonBot! 👋 I'm ${BRAND_NAME}'s AI concierge. Ask me about CAC registration, websites, social media, Google Business, SEO, importation coaching, or flights — or tap a quick question below.`,
+  text: `Hi, I'm XonBot! 👋 I'm ${BRAND_NAME}'s AI concierge. Ask me about CAC registration, websites, social media, creative design, Google Business, SEO, importation coaching, or flights — or tap a quick question below.`,
   quickActions: QUICK_PROMPTS,
   ts: Date.now(),
 };

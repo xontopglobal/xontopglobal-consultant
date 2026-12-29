@@ -15,14 +15,16 @@ import {
 import {
   BRAND_NAME,
   CAC_PACKAGES,
+  CREATIVE_PORTFOLIO,
   IMPORT_SYLLABUS,
   SERVICE_IMAGES,
   SERVICES,
+  SERVICE_VISUALS,
   WHATSAPP_LINK,
 } from "../constants";
 import { toast } from "sonner";
 
-type TabKey = "web" | "social" | "google" | "seo" | "cac" | "flight" | "coach";
+type TabKey = "web" | "social" | "google" | "seo" | "cac" | "flight" | "coach" | "creative";
 
 const ICON_MAP = {
   web: Sparkle,
@@ -32,6 +34,7 @@ const ICON_MAP = {
   cac: Building,
   flight: AirplaneTakeoff,
   coach: Handshake,
+  creative: Sparkle,
 };
 
 export default function ServicesBento() {
@@ -46,11 +49,11 @@ export default function ServicesBento() {
             Our Services
           </span>
           <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl dark:text-white">
-            Seven pillars. One partner.
+            Eight service pillars. One trusted partner.
           </h2>
           <p className="mt-4 text-slate-600 dark:text-slate-300">
             Whatever your next move is — launching online, registering your
-            company, or flying out — {BRAND_NAME} handles it end-to-end.
+            company, creating your brand, or flying out — {BRAND_NAME} helps you move forward.
           </p>
         </div>
 
@@ -113,8 +116,24 @@ export default function ServicesBento() {
               </a>
             </div>
 
-            {/* Right: features checklist */}
-            <div className="p-8">
+            {/* Right: service visual and features */}
+            <div className="p-6 sm:p-8">
+              <div className="mb-6 overflow-hidden rounded-2xl bg-slate-100 dark:bg-white/5">
+                <img
+                  src={SERVICE_VISUALS[active.id]?.image}
+                  alt={SERVICE_VISUALS[active.id]?.alt ?? active.title}
+                  loading="lazy"
+                  className="h-48 w-full object-cover sm:h-56"
+                />
+                <div className="flex items-center justify-between gap-3 px-4 py-3">
+                  <span className="text-xs font-semibold text-slate-600 dark:text-slate-300">
+                    {active.title} — service preview
+                  </span>
+                  <span className="rounded-full bg-emerald-500/10 px-2.5 py-1 text-[10px] font-bold text-emerald-700 dark:text-emerald-300">
+                    Visual overview
+                  </span>
+                </div>
+              </div>
               <p className="text-xs font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
                 What's included
               </p>
@@ -147,6 +166,65 @@ export default function ServicesBento() {
             </div>
           </div>
         </motion.div>
+
+        {/* Creative portfolio showcase */}
+        <section id="creative-portfolio" className="mt-24 scroll-mt-24">
+          <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+            <div className="max-w-2xl">
+              <span className="text-xs font-bold uppercase tracking-[0.2em] text-emerald-600 dark:text-emerald-400">
+                Creative portfolio
+              </span>
+              <h3 className="mt-3 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl dark:text-white">
+                See the kinds of work we can create
+              </h3>
+              <p className="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                Explore visual examples of the creative services available for businesses, churches, NGOs and entrepreneurs.
+              </p>
+            </div>
+            <a
+              href={`${WHATSAPP_LINK}?text=${encodeURIComponent("Hello Xontopglobal Consultant! I would like to discuss a creative design project.")}`}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex shrink-0 items-center gap-2 rounded-full bg-gradient-to-r from-emerald-500 to-cyan-600 px-5 py-3 text-sm font-bold text-white shadow-lg shadow-emerald-600/20 transition hover:brightness-110"
+            >
+              Request a design <ArrowRight size={16} weight="bold" />
+            </a>
+          </div>
+          <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {CREATIVE_PORTFOLIO.map((item, i) => (
+              <motion.article
+                key={item.title}
+                initial={{ opacity: 0, y: 16 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-40px" }}
+                transition={{ duration: 0.35, delay: i * 0.05 }}
+                className="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl dark:border-white/10 dark:bg-white/5"
+              >
+                <div className="relative overflow-hidden bg-slate-100 dark:bg-white/5">
+                  <img
+                    src={item.image}
+                    alt={item.alt}
+                    loading="lazy"
+                    className="h-48 w-full object-cover transition duration-500 group-hover:scale-105"
+                  />
+                  <span className="absolute left-3 top-3 rounded-full bg-slate-950/75 px-3 py-1 text-[10px] font-bold text-white backdrop-blur">
+                    {item.category}
+                  </span>
+                </div>
+                <div className="p-5">
+                  <h4 className="text-base font-extrabold text-slate-900 dark:text-white">{item.title}</h4>
+                  <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">{item.description}</p>
+                  <p className="mt-3 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300">
+                    Illustrative service sample
+                  </p>
+                </div>
+              </motion.article>
+            ))}
+          </div>
+          <p className="mt-4 text-xs text-slate-400 dark:text-slate-500">
+            Images are illustrative examples of service categories, not representations of completed client projects.
+          </p>
+        </section>
 
         {/* CAC packages */}
         <CACPackages />

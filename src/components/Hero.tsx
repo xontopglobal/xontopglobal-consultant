@@ -13,7 +13,7 @@ import { BRAND_NAME, QUOTE_PRESETS, SERVICES, SERVICE_IMAGES, WHATSAPP_LINK } fr
 
 const STATS = [
   { value: "350+", label: "Projects delivered" },
-  { value: "7", label: "Service pillars" },
+  { value: "8", label: "Service pillars" },
   { value: "98%", label: "Client satisfaction" },
   { value: "24/7", label: "Support & travel desk" },
 ];
@@ -76,8 +76,8 @@ export default function Hero() {
             className="mt-5 max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg dark:text-slate-300"
           >
             One trusted partner for websites &amp; apps, social media marketing,
-            Google Business registration, SEO, CAC company registration, digital
-            importation coaching, and flights — built to take you global.
+            creative design, Google Business registration, SEO, CAC company
+            registration, digital importation coaching, and flights — built to take you global.
           </motion.p>
 
           <motion.div

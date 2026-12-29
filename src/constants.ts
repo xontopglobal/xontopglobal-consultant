@@ -8,6 +8,7 @@ export const WHATSAPP_TEXT =
 
 export const NAV_LINKS = [
   { label: "Services", href: "#services" },
+  { label: "Creative Portfolio", href: "#creative-portfolio" },
   { label: "CAC Registration", href: "#cac" },
   { label: "Travel Desk", href: "#travel-booking" },
   { label: "Importation Academy", href: "#import" },
@@ -127,6 +128,42 @@ export const SERVICES: Service[] = [
       "Fast-selling product research",
     ],
   },
+  {
+    id: "creative",
+    title: "Creative & AI Solutions",
+    tagline: "Ideas transformed into standout content",
+    description:
+      "Professional graphic design, AI-assisted content creation, business branding, social media creatives, e-books, presentations, and communication materials for businesses, churches, and NGOs.",
+    icon: "creative",
+    accent: "from-emerald-500 to-cyan-600",
+    features: [
+      "Flyers, posters & promotional graphics",
+      "Business branding & visual identity",
+      "Social media content packs",
+      "E-books, brochures & company profiles",
+      "Presentations and AI-assisted copywriting",
+    ],
+  },
+];
+
+export const SERVICE_VISUALS: Record<string, { image: string; alt: string }> = {
+  web: { image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200&q=85", alt: "Web development workspace" },
+  social: { image: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=1200&q=85", alt: "Social media marketing workspace" },
+  google: { image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1200&q=85", alt: "Local business serving a customer" },
+  seo: { image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=85", alt: "Digital analytics dashboard" },
+  cac: { image: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1200&q=85", alt: "Business documents and paperwork" },
+  flight: { image: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1200&q=85", alt: "Passenger aircraft above the clouds" },
+  coach: { image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1200&q=85", alt: "Freight containers and import logistics" },
+  creative: { image: "https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=1200&q=85", alt: "Creative graphic design workspace" },
+};
+
+export const CREATIVE_PORTFOLIO = [
+  { title: "Church & Event Flyers", category: "Event design", image: "https://images.unsplash.com/photo-1507692049790-de58290a4334?w=900&q=85", alt: "Church event and worship gathering", description: "Event posters, conference flyers and programme announcements." },
+  { title: "Business Promotions", category: "Marketing design", image: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=900&q=85", alt: "Business team planning a marketing campaign", description: "Promotional graphics, product campaigns and sales creatives." },
+  { title: "NGO Campaign Materials", category: "Nonprofit design", image: "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=900&q=85", alt: "Community education and outreach activity", description: "Fundraising campaigns, awareness posters and impact reports." },
+  { title: "Brand Identity", category: "Branding", image: "https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=900&q=85", alt: "Brand identity and stationery presentation", description: "Logo direction, brand colours, stationery and social templates." },
+  { title: "E-books & Publications", category: "Editorial design", image: "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=900&q=85", alt: "Books arranged for a publication project", description: "Digital guides, workbooks, brochures and company profiles." },
+  { title: "Social Media Content", category: "Content design", image: "https://images.unsplash.com/photo-1611926653458-09294b3142bf?w=900&q=85", alt: "Social media content creation workspace", description: "Branded post sets, campaign calendars and platform graphics." },
 ];
 
 export const CAC_PACKAGES: CACPackage[] = [
@@ -207,7 +244,7 @@ export const SERVICE_IMAGES = {
     gallery: [
       "https://images.unsplash.com/photo-1578575437130-527eed3abbec?w=600&q=80",
       "https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?w=600&q=80",
-      "https://images.unsplash.com/photo-1588691866550-1aafa0e43f6e?w=600&q=80",
+      "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=600&q=80",
     ],
     alt: "Global sea-freight containers, warehouse logistics, and e-commerce product sourcing",
   },
