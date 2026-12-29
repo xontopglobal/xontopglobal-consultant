@@ -1,4 +1,5 @@
-import { ArrowUpRight, ShoppingBag, CarFront, Plane } from "lucide-react";
+import { ArrowUpRight, ShoppingBag, CarFront, Plane, Building2, FileText, BadgeCheck, Globe2, Landmark } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const promotions = [
   {
@@ -40,6 +41,23 @@ export default function HomepagePromotions() {
   return (
     <section aria-labelledby="homepage-promotions-title" className="bg-[#F4F7FB] px-4 py-12 sm:px-6 lg:px-8 dark:bg-[#0A192F]">
       <div className="mx-auto max-w-7xl">
+        <Link to="/business-support" className="group mb-10 block overflow-hidden rounded-3xl bg-gradient-to-r from-[#64152D] via-[#9F2745] to-[#D69B19] p-6 text-white shadow-lg transition hover:-translate-y-0.5 hover:shadow-xl sm:p-8">
+          <div className="flex flex-col justify-between gap-6 md:flex-row md:items-center">
+            <div className="max-w-2xl">
+              <span className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-[0.16em]"><Building2 size={14} /> Business documentation</span>
+              <h2 className="mt-3 text-2xl font-black sm:text-3xl">Business Documentation &amp; Corporate Identity</h2>
+              <p className="mt-2 text-sm leading-6 text-white/90">Explore TIN and SCUML registration support, company letterhead design, and professional social media business page setup.</p>
+              <span className="mt-4 inline-flex items-center gap-2 rounded-full bg-[#FFE08A] px-5 py-2.5 text-sm font-extrabold text-[#4B1024] transition group-hover:bg-white">View Business Documentation Services <ArrowUpRight size={17} /></span>
+            </div>
+            <div className="grid grid-cols-2 gap-2 text-xs font-bold sm:grid-cols-4 md:max-w-sm">
+              <span className="rounded-xl border border-white/20 bg-white/10 p-3"><BadgeCheck size={20} className="mb-2 text-[#FFE08A]" />TIN support</span>
+              <span className="rounded-xl border border-white/20 bg-white/10 p-3"><Landmark size={20} className="mb-2 text-[#FFE08A]" />SCUML support</span>
+              <span className="rounded-xl border border-white/20 bg-white/10 p-3"><FileText size={20} className="mb-2 text-[#FFE08A]" />Letterheads</span>
+              <span className="rounded-xl border border-white/20 bg-white/10 p-3"><Globe2 size={20} className="mb-2 text-[#FFE08A]" />Social pages</span>
+            </div>
+          </div>
+        </Link>
+
         <div className="mb-7 flex flex-wrap items-end justify-between gap-3">
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-emerald-600 dark:text-emerald-400">Partner offers</p>
