@@ -4,6 +4,7 @@ import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import ServicesBento from "./components/ServicesBento";
 import TravelBookingHub from "./components/TravelBookingHub";
+import HomepagePromotions from "./components/HomepagePromotions";
 import ConsultationAndContact from "./components/ConsultationAndContact";
 import AIChatBot from "./components/AIChatBot";
 
@@ -24,6 +25,7 @@ export default function App() {
 
       <main>
         <Hero />
+        <HomepagePromotions />
         <ServicesBento />
         <TravelBookingHub />
       </main>
