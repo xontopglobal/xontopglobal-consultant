@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
 import {
   GithubLogo,
@@ -26,7 +27,7 @@ export default function Navbar({ onConsult, onDeployGuide }: NavbarProps) {
   return (
     <header className="sticky top-0 z-50 border-b-2 border-[#F2C14E]/70 bg-white/95 shadow-[0_5px_24px_rgba(83,13,39,0.08)] backdrop-blur-xl dark:border-[#F2C14E]/30 dark:bg-[#160A10]/95">
       <nav className="mx-auto flex min-h-[76px] max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:min-h-[88px] lg:px-8">
-        <a href="#top" aria-label={BRAND_NAME} className="group flex min-w-0 items-center gap-2.5 sm:gap-3.5">
+        <Link to="/" aria-label={BRAND_NAME} className="group flex min-w-0 items-center gap-2.5 sm:gap-3.5">
           <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-[#B20D3A] via-[#8F1236] to-[#5C102A] text-[#FFE08A] shadow-lg shadow-[#8F1236]/25 ring-2 ring-[#F2C14E]/70 transition-transform group-hover:scale-105 sm:h-14 sm:w-14">
             <Sparkle size={27} weight="fill" />
           </span>
@@ -38,17 +39,17 @@ export default function Navbar({ onConsult, onDeployGuide }: NavbarProps) {
               Consultant
             </span>
           </span>
-        </a>
+        </Link>
 
         <div className="hidden items-center gap-6 xl:flex">
           {NAV_LINKS.map((l) => (
-            <a
+            <Link
               key={l.href}
-              href={l.href}
+              to={l.href}
               className="text-sm font-bold text-slate-700 transition hover:text-[#A20F3B] dark:text-slate-200 dark:hover:text-[#F2C14E]"
             >
               {l.label}
-            </a>
+            </Link>
           ))}
         </div>
 
@@ -98,14 +99,14 @@ export default function Navbar({ onConsult, onDeployGuide }: NavbarProps) {
           >
             <div className="space-y-1 px-4 py-4">
               {NAV_LINKS.map((l) => (
-                <a
+                <Link
                   key={l.href}
-                  href={l.href}
+                  to={l.href}
                   onClick={close}
                   className="block rounded-xl px-3 py-3 text-sm font-bold text-[#68142F] transition hover:bg-[#FFF3D0] dark:text-white dark:hover:bg-white/10"
                 >
                   {l.label}
-                </a>
+                </Link>
               ))}
               <div className="grid grid-cols-1 gap-2 pt-3 sm:grid-cols-3">
                 <a
