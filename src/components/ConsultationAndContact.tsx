@@ -145,32 +145,6 @@ ${form.message || "I'd like a consultation."}`
            
 
             <motion.a
-              href={`mailto:${EMAIL}`}
-              initial={{ opacity: 0, x: 16 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, margin: "-60px" }}
-              transition={{ duration: 0.45, delay: 0.1, ease: "easeOut" }}
-              className="group flex items-center gap-4 rounded-3xl border border-slate-200 bg-white p-6 transition hover:border-cyan-400 hover:shadow-lg dark:border-white/10 dark:bg-white/5 dark:hover:border-cyan-400/50"
-            >
-              <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-cyan-500 to-blue-600 text-white shadow-lg shadow-cyan-600/25">
-                <Envelope size={22} weight="fill" />
-              </span>
-              <div className="flex-1">
-                <p className="text-xs font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">
-                  Email us
-                </p>
-                <p className="mt-0.5 truncate text-base font-extrabold text-slate-900 dark:text-white">
-                  {EMAIL}
-                </p>
-              </div>
-              <ArrowRight
-                size={20}
-                weight="bold"
-                className="text-slate-300 transition group-hover:translate-x-1 group-hover:text-cyan-500 dark:text-slate-600"
-              />
-            </motion.a>
-
-            <motion.a
               href={`${WHATSAPP_LINK}?text=${encodeURIComponent("Hello Xontopglobal Consultant! I'd like to chat about your services.")}`}
               target="_blank"
               rel="noreferrer"
@@ -424,10 +398,15 @@ function Footer() {
                 <span className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-[#F8D66D]/20 text-[#FFE08A]">
                   <MapPin size={18} weight="fill" />
                 </span>
-                <div>
+                <div className="min-w-0 flex-1">
                   <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#FFE08A]">
                     Our Office
                   </p>
+
+                  <a href={`mailto:${EMAIL}`} className="mt-4 flex items-center gap-2.5 border-b border-white/20 pb-4 text-sm font-semibold text-white transition hover:text-[#FFE08A]">
+                    <Envelope size={17} weight="fill" className="shrink-0 text-[#FFE08A]" />
+                    <span className="break-all">{EMAIL}</span>
+                  </a>
                   <address className="mt-2 not-italic text-sm font-semibold leading-relaxed text-white">
                     200C Ab-OW,<br />
                     Aba, 450272,<br />
