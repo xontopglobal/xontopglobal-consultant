@@ -7,12 +7,13 @@ export const WHATSAPP_TEXT =
   "Hello Xontopglobal Consultant! I found you through your website and I'd love to make an enquiry.";
 
 export const NAV_LINKS = [
-  { label: "Services", href: "#services" },
-  { label: "Pricing", href: "#packages" },
-  { label: "Creative Portfolio", href: "#creative-portfolio" },
-  { label: "Travel Desk", href: "#travel-booking" },
-  { label: "Importation Academy", href: "#import" },
-  { label: "Contact", href: "#contact" },
+  { label: "Home", href: "/" },
+  { label: "Services", href: "/services" },
+  { label: "Pricing", href: "/pricing" },
+  { label: "Creative Portfolio", href: "/services#creative-portfolio" },
+  { label: "Travel Desk", href: "/travel" },
+  { label: "Importation Academy", href: "/services#import" },
+  { label: "Contact", href: "/#contact" },
 ];
 
 export const SERVICES: Service[] = [
