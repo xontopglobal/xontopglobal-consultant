@@ -71,7 +71,7 @@ ${form.message || "I'd like a consultation."}`
               Let's Build Your Business for Success
           </h2>
           <p className="mt-4 text-slate-600 dark:text-slate-300">
-            Tell us what you need — website development, CAC registration, Google Business Profile, digital marketing, travel services, or importation coaching. We'll recommend the right solution and get back to you shortly..
+            Tell us what you need — website and app development, creative design, social media marketing, CAC registration, SEO, travel services, or importation coaching. We'll recommend the right solution and get back to you shortly.
           </p>
         </div>
 
@@ -113,6 +113,7 @@ ${form.message || "I'd like a consultation."}`
                 {[
                   "Website & App Development",
                   "Social Media Marketing",
+                  "Creative & AI Solutions",
                   "Google Business Profile",
                   "SEO & Organic Growth",
                   "CAC Business Registration",
