@@ -1,5 +1,6 @@
 import { useCallback, useState } from "react";
 import { Toaster } from "sonner";
+import { MapPin, Truck } from "lucide-react";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import ServicesBento from "./components/ServicesBento";
@@ -23,6 +24,20 @@ export default function App() {
         onConsult={() => scrollTo("contact")}
         onDeployGuide={() => scrollTo("services")}
       />
+
+      <div className="border-b border-emerald-200/70 bg-gradient-to-r from-slate-950 via-[#123B55] to-emerald-800 px-4 py-3 text-white">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-center gap-2 text-center sm:flex-row sm:gap-3">
+          <span className="inline-flex items-center gap-2 text-sm font-extrabold">
+            <Truck size={18} className="shrink-0 text-emerald-300" />
+            Pickup &amp; Home Delivery Available
+          </span>
+          <span className="hidden text-white/50 sm:inline">|</span>
+          <span className="inline-flex items-center gap-1.5 text-xs leading-5 text-white/85 sm:text-sm">
+            <MapPin size={14} className="shrink-0 text-emerald-300" />
+            Available across our services. Delivery charges depend on your location and order.
+          </span>
+        </div>
+      </div>
 
       <main>
         <Hero />
