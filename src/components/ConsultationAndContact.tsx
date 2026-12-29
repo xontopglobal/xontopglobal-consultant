@@ -162,8 +162,7 @@ ${form.message || "I'd like a consultation."}`
                   WhatsApp business line
                 </p>
                 <p className="mt-0.5 text-lg font-extrabold text-slate-900 dark:text-white">
-                  
-    
+                  +234 816 296 5913
                 </p>
               </div>
               <ArrowRight
@@ -417,13 +416,11 @@ function Footer() {
           <p className="text-xs text-slate-400 dark:text-slate-500">
             © {new Date().getFullYear()} {BRAND_NAME}. All rights reserved.
           </p>
-          <a
-            href="#top"
-            className="inline-flex items-center gap-2 rounded-full border border-slate-200 px-4 py-2 text-[11px] font-bold text-slate-500 transition hover:border-emerald-500 hover:text-emerald-600 dark:border-white/15 dark:text-slate-300 dark:hover:text-emerald-400"
-          >
-            <Code size={13} weight="bold" className="text-emerald-500" />
-            Built for VSCode · GitHub · Netlify
-          </a>
+          <div className="flex flex-wrap items-center justify-center gap-4 text-xs font-semibold">
+            <a href="/privacy-policy" className="text-slate-500 underline hover:text-emerald-600 dark:text-slate-300">Privacy Policy</a>
+            <a href="/terms" className="text-slate-500 underline hover:text-emerald-600 dark:text-slate-300">Terms of Use</a>
+            <a href="#top" className="text-slate-500 underline hover:text-emerald-600 dark:text-slate-300">Back to top</a>
+          </div>
         </div>
       </div>
     </footer>

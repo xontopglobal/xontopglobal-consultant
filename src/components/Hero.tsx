@@ -12,10 +12,10 @@ import {
 import { BRAND_NAME, QUOTE_PRESETS, SERVICES, SERVICE_IMAGES, WHATSAPP_LINK } from "../constants";
 
 const STATS = [
-  { value: "350+", label: "Projects delivered" },
-  { value: "8", label: "Service pillars" },
-  { value: "98%", label: "Client satisfaction" },
-  { value: "24/7", label: "Support & travel desk" },
+  { value: "8", label: "Core service areas" },
+  { value: "Nigeria", label: "Primary market" },
+  { value: "Online", label: "Enquiry support" },
+  { value: "Local & global", label: "Client reach" },
 ];
 
 export default function Hero() {
@@ -184,11 +184,11 @@ export default function Hero() {
           </div>
           <div className="absolute -bottom-4 -left-5 hidden -rotate-3 items-center gap-2 rounded-2xl bg-slate-900 px-4 py-3 text-xs font-bold text-white shadow-xl lg:flex dark:bg-white dark:text-slate-900">
             <Rocket size={16} weight="fill" className="text-emerald-400" />
-            Deploy-ready · GitHub → Netlify
+            Digital solutions · Business support
           </div>
           <div className="absolute -top-4 -right-4 hidden rotate-3 items-center gap-1.5 rounded-full bg-white px-4 py-2 text-xs font-bold text-slate-700 shadow-lg lg:flex dark:bg-slate-800 dark:text-slate-100">
             <CheckCircle size={15} weight="fill" className="text-emerald-500" />
-            Fully verified business
+            Professional service support
           </div>
         </motion.div>
       </div>

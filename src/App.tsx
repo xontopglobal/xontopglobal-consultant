@@ -9,11 +9,40 @@ import ServicePackages from "./components/ServicePackages";
 import BusinessSupport from "./components/BusinessSupport";
 import TravelBookingHub from "./components/TravelBookingHub";
 import HomepagePromotions from "./components/HomepagePromotions";
+import LegalPages from "./components/LegalPages";
 import ConsultationAndContact from "./components/ConsultationAndContact";
 import AIChatBot from "./components/AIChatBot";
 
 function ScrollManager() {
   const { pathname, hash } = useLocation();
+
+  useEffect(() => {
+    const pages: Record<string, { title: string; description: string }> = {
+      "/": { title: "Xontopglobal Consultant | Digital Solutions & Business Support in Nigeria", description: "Website and app development, social media marketing, creative design, Google Business Profile support, SEO, CAC registration assistance, importation coaching and travel booking support." },
+      "/services": { title: "Our Services | Xontopglobal Consultant", description: "Explore website and app development, digital marketing, SEO, CAC registration assistance, creative design, importation coaching and travel support." },
+      "/pricing": { title: "Service Packages & Pricing | Xontopglobal Consultant", description: "Review service options and request a tailored quotation from Xontopglobal Consultant." },
+      "/travel": { title: "Travel Desk | Xontopglobal Consultant", description: "Get assistance with flight and hotel enquiries, travel planning and visa application guidance." },
+      "/business-support": { title: "Business Documentation & Corporate Identity | Xontopglobal Consultant", description: "Support with TIN and SCUML documentation, company letterhead design and professional social media business page setup." },
+      "/privacy-policy": { title: "Privacy Policy | Xontopglobal Consultant", description: "Learn how Xontopglobal Consultant handles information submitted through its website and enquiry channels." },
+      "/terms": { title: "Terms of Use | Xontopglobal Consultant", description: "Read the terms that apply when using the Xontopglobal Consultant website and enquiry services." },
+    };
+    const page = pages[pathname] ?? pages["/"];
+    document.title = page.title;
+    let description = document.querySelector('meta[name="description"]');
+    if (!description) {
+      description = document.createElement("meta");
+      description.setAttribute("name", "description");
+      document.head.appendChild(description);
+    }
+    description.setAttribute("content", page.description);
+    let canonical = document.querySelector('link[rel="canonical"]');
+    if (!canonical) {
+      canonical = document.createElement("link");
+      canonical.setAttribute("rel", "canonical");
+      document.head.appendChild(canonical);
+    }
+    canonical.setAttribute("href", `https://xontopglobal-consultant.vercel.app${pathname === "/" ? "/" : pathname}`);
+  }, [pathname]);
 
   useEffect(() => {
     if (hash) {
@@ -66,6 +95,8 @@ function SiteLayout() {
           <Route path="/pricing" element={<ServicePackages />} />
           <Route path="/travel" element={<TravelBookingHub />} />
           <Route path="/business-support" element={<BusinessSupport />} />
+          <Route path="/privacy-policy" element={<LegalPages page="privacy" />} />
+          <Route path="/terms" element={<LegalPages page="terms" />} />
           <Route path="*" element={<><Hero /><HomepagePromotions /></>} />
         </Routes>
       </main>
