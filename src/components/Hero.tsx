@@ -109,26 +109,7 @@ export default function Hero() {
         
           
         
-            <p className="text-xs font-semibold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-              What do you need today?
-            </p>
-            <div className="mt-3 flex flex-wrap gap-2">
-              {SERVICES.map((s) => (
-                <a
-                  key={s.id}
-                  href="#services"
-                  onClick={() => setActive(s.id)}
-                  className={
-                    "rounded-full border px-4 py-2 text-xs font-semibold transition " +
-                    (active === s.id
-                      ? "border-emerald-500 bg-emerald-500 text-white shadow-md shadow-emerald-500/30"
-                      : "border-slate-300 bg-white/70 text-slate-600 hover:border-emerald-400 hover:text-emerald-600 dark:border-white/15 dark:bg-white/5 dark:text-slate-300 dark:hover:border-emerald-400 dark:hover:text-emerald-400")
-                  }
-                >
-                  {s.title}
-                </a>
-              ))}
-            </div>
+
           </motion.div>
         </div>
 
