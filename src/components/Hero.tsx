@@ -87,7 +87,7 @@ export default function Hero() {
             className="mt-8 flex flex-wrap items-center gap-4"
           >
             <a
-              href="#services"
+              href="/services"
               className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-emerald-500 to-cyan-600 px-6 py-3.5 text-sm font-bold text-white shadow-xl shadow-emerald-600/30 transition hover:brightness-110"
             >
               Explore Our Services
