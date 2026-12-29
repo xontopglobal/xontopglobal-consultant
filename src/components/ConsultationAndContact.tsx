@@ -162,8 +162,7 @@ ${form.message || "I'd like a consultation."}`
                   WhatsApp business line
                 </p>
                 <p className="mt-0.5 text-lg font-extrabold text-slate-900 dark:text-white">
-                  
-    
+                  +234 816 296 5913
                 </p>
               </div>
               <ArrowRight
