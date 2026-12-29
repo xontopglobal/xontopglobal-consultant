@@ -188,7 +188,7 @@ export default function ServicePackages() {
           </div>
         </div>
 
-        <div className="mt-8 flex flex-col items-start justify-between gap-5 rounded-3xl bg-gradient-to-r from-slate-950 via-[#123B55] to-emerald-800 p-6 text-white sm:flex-row sm:items-center sm:p-8">
+        <div className="mt-8 flex flex-col items-start justify-between gap-5 rounded-3xl bg-gradient-to-r from-[#64152D] via-[#9F2745] to-[#D69B19] p-6 text-white sm:flex-row sm:items-center sm:p-8">
           <div className="max-w-2xl">
             <h3 className="text-xl font-extrabold sm:text-2xl">Need a service combination or a custom solution?</h3>
             <p className="mt-2 text-sm leading-6 text-white/75">Social media management, creative design, app development, travel bookings and tailored consulting are quoted according to your brief. Tell us what you want to achieve.</p>
@@ -197,7 +197,7 @@ export default function ServicePackages() {
             href={whatsappLink(`Hello ${BRAND_NAME}, I would like a custom service quotation. Please help me.`)}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex shrink-0 items-center gap-2 rounded-full bg-white px-5 py-3 text-sm font-extrabold text-slate-950 transition hover:bg-emerald-100"
+            className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#FFE08A] px-5 py-3 text-sm font-extrabold text-[#4B1024] transition hover:bg-white"
           >
             <MessageCircle size={17} /> Request a custom quote
           </a>
