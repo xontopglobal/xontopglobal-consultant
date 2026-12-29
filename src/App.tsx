@@ -1,6 +1,6 @@
 import { useCallback, useState } from "react";
 import { Toaster } from "sonner";
-import { MapPin, Truck } from "lucide-react";
+import { MapPin, Truck, Plane } from "lucide-react";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import ServicesBento from "./components/ServicesBento";
@@ -26,7 +26,7 @@ export default function App() {
       />
 
       <div className="border-b border-emerald-200/70 bg-gradient-to-r from-slate-950 via-[#123B55] to-emerald-800 px-4 py-3 text-white">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-center gap-2 text-center sm:flex-row sm:gap-3">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-center gap-3 text-center sm:flex-row sm:flex-wrap sm:gap-4">
           <span className="inline-flex items-center gap-2 text-sm font-extrabold">
             <Truck size={18} className="shrink-0 text-emerald-300" />
             Pickup &amp; Home Delivery Available
@@ -35,6 +35,10 @@ export default function App() {
           <span className="inline-flex items-center gap-1.5 text-xs leading-5 text-white/85 sm:text-sm">
             <MapPin size={14} className="shrink-0 text-emerald-300" />
             Available across our services. Delivery charges depend on your location and order.
+          </span>
+          <span className="inline-flex items-center gap-2 rounded-full border border-amber-300/40 bg-amber-400 px-4 py-2 text-xs font-extrabold text-slate-950 shadow-sm sm:text-sm">
+            <Plane size={16} className="shrink-0" />
+            International Passport Delivery
           </span>
         </div>
       </div>
