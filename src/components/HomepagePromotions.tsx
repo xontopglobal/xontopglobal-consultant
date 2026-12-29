@@ -6,7 +6,7 @@ const promotions = [
     eyebrow: "AIRPORT TRANSFERS",
     title: "Arrange a smooth airport pickup",
     description: "Explore convenient airport transfer options for your arrival and family travel.",
-    image: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1200&q=85",
+    image: "/images/trip-airport-transfer.webp",
     href: "https://Trip.com?Allianceid=3327965&SID=15620224&trip_sub1=&trip_sub3=D22858194",
     action: "Book airport transfer",
     icon: Plane,
