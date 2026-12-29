@@ -1,4 +1,5 @@
-import { ArrowUpRight, ShoppingBag, CarFront, Plane } from "lucide-react";
+import { ArrowUpRight, ShoppingBag, CarFront, Plane, Building2, FileText, BadgeCheck, Globe2 } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const promotions = [
   {
