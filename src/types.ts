@@ -3,7 +3,7 @@ export interface Service {
   title: string;
   tagline: string;
   description: string;
-  icon: "globe" | "mega" | "pin" | "chart" | "cap" | "flight" | "coach";
+  icon: "globe" | "mega" | "pin" | "chart" | "cap" | "flight" | "coach" | "creative";
   accent: string;
   features: string[];
 }
