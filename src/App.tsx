@@ -6,6 +6,7 @@ import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import ServicesBento from "./components/ServicesBento";
 import ServicePackages from "./components/ServicePackages";
+import BusinessSupport from "./components/BusinessSupport";
 import TravelBookingHub from "./components/TravelBookingHub";
 import HomepagePromotions from "./components/HomepagePromotions";
 import ConsultationAndContact from "./components/ConsultationAndContact";
@@ -64,6 +65,7 @@ function SiteLayout() {
           <Route path="/services" element={<ServicesBento />} />
           <Route path="/pricing" element={<ServicePackages />} />
           <Route path="/travel" element={<TravelBookingHub />} />
+          <Route path="/business-support" element={<BusinessSupport />} />
           <Route path="*" element={<><Hero /><HomepagePromotions /></>} />
         </Routes>
       </main>
