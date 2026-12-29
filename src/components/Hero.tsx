@@ -13,7 +13,7 @@ import { BRAND_NAME, QUOTE_PRESETS, SERVICES, SERVICE_IMAGES, WHATSAPP_LINK } fr
 
 const STATS = [
   { value: "350+", label: "Projects delivered" },
-  { value: "7", label: "Service pillars" },
+  { value: "8", label: "Service pillars" },
   { value: "98%", label: "Client satisfaction" },
   { value: "24/7", label: "Support & travel desk" },
 ];
