@@ -386,12 +386,6 @@ function Footer() {
               Contact
             </p>
             <ul className="mt-4 space-y-3 text-sm text-slate-500 dark:text-slate-400">
-              <li>
-                <a href={`mailto:${EMAIL}`} className="flex items-center gap-2.5 break-all transition hover:text-cyan-600 dark:hover:text-cyan-400">
-                  <Envelope size={15} weight="fill" className="shrink-0 text-cyan-600 dark:text-cyan-400" />
-                  {EMAIL}
-                </a>
-              </li>
             </ul>
             <div className="mt-5 rounded-2xl bg-gradient-to-br from-[#64152D] via-[#9F2745] to-[#D69B19] p-4 text-white shadow-lg shadow-[#64152D]/20">
               <div className="flex items-start gap-3">
