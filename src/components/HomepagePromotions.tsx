@@ -59,7 +59,6 @@ export default function HomepagePromotions() {
             );
           })}
         </div>
-        <p className="mt-4 text-xs text-slate-400 dark:text-slate-500">Jumia and BE FORWARD links use the affiliate/referral URLs supplied.</p>
       </div>
     </section>
   );
